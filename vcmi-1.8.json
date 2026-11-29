@@ -858,7 +858,7 @@
 		"aom-greek" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-greek/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 200.862,
+			"downloadSize" : 201.072,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/screenshots/01-greek-loading.png"
