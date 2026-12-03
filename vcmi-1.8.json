@@ -865,12 +865,12 @@
 			]
 		},
 		"aom-egyptian" : {
-			"mod" : "https://raw.githubusercontent.com/yche2990/aom-egyptian/vcmi-1.8/mod.json",
-			"download" : "https://github.com/yche2990/aom-egyptian/archive/refs/heads/vcmi-1.8.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/aom-egyptian/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 165.622,
 			"githubStars" : 0,
 			"screenshots" : [
-				"https://raw.githubusercontent.com/yche2990/aom-egyptian/vcmi-1.8/screenshots/01-egypt-loading.png"
+				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/01-egypt-loading.png"
 			]
 		}
 	}
