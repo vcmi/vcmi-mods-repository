@@ -738,7 +738,7 @@
 				"https://raw.githubusercontent.com/vcmi-mods/mmai/vcmi-1.8-latest/screenshots/screenshot-01.png"
 			],
 			"downloadSize" : 47.914,
-			"githubStars" : 20
+			"githubStars" : 21
 		},
 		"tears-of-ashan" : "https://github.com/vcmi-mods/tears-of-ashan/releases/download/1.8/mod.json",
 		"the-great-expansion" : "https://github.com/vcmi-mods/the-great-expansion/releases/download/1.8/mod.json",
@@ -871,7 +871,7 @@
 		"aom-egyptian" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-egyptian/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 165.622,
+			"downloadSize" : 165.86,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/01-egypt-loading.png"
