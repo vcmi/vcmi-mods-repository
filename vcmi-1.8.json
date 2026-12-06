@@ -433,16 +433,16 @@
 			"githubStars" : 2
 		},
 		"h3Evo" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/H3Evo/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/H3Evo/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.7/Screenshots/Adventure%20Map.png",
-				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.7/Screenshots/Instalation%201%20-%20Needed%20WoG%20Submods.png",
-				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.7/Screenshots/Instalation%202%20-%20Needed%20ToW%20Submods.png",
-				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.7/Screenshots/Instalation%203%20-%20Needed%20Andruids%20Expansion%20Submods.png",
-				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.7/Screenshots/ToW%20alternate%20creatures%20-%20Tower%20Build%20Screen.png",
-				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.7/Screenshots/ToW%20alternate%20creatures%20-%20Tower%20Overview.png",
-				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.7/Screenshots/ToW%20alternate%20creatures%20-%20Tower%20Recruting%20Screen.png"
+				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.8/Screenshots/Adventure%20Map.png",
+				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.8/Screenshots/Instalation%201%20-%20Needed%20WoG%20Submods.png",
+				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.8/Screenshots/Instalation%202%20-%20Needed%20ToW%20Submods.png",
+				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.8/Screenshots/Instalation%203%20-%20Needed%20Andruids%20Expansion%20Submods.png",
+				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.8/Screenshots/ToW%20alternate%20creatures%20-%20Tower%20Build%20Screen.png",
+				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.8/Screenshots/ToW%20alternate%20creatures%20-%20Tower%20Overview.png",
+				"https://raw.githubusercontent.com/vcmi-mods/H3Evo/vcmi-1.8/Screenshots/ToW%20alternate%20creatures%20-%20Tower%20Recruting%20Screen.png"
 			],
 			"downloadSize" : 7.641,
 			"githubStars" : 1
