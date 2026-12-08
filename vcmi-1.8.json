@@ -720,8 +720,8 @@
 		},
 		"market-of-time" : "https://github.com/vcmi-mods/market-of-time/releases/download/1.8/mod.json",
 		"hd-remastered" : {
-			"mod" : "https://github.com/vcmi-mods/hd-remastered/releases/download/1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/hd-remastered/releases/download/1.7/hd-remastered-vcmi-1.7.zip"
+			"mod" : "https://github.com/vcmi-mods/HD-remastered/releases/download/1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/HD-remastered/releases/download/1.8/HD-remastered-vcmi-1.8.zip"
 		},
 		"more-secondary" : {
 			"mod" : "https://github.com/vcmi-mods/more-secondary/releases/download/1.7/mod.json",
