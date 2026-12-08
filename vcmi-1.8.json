@@ -209,12 +209,12 @@
 		},
 		"abyss-town" : "https://github.com/vcmi-mods/abyss-town/releases/download/1.8/mod.json",
 		"retreat-town" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/retreat-town/vcmi-1.7/retreat-town/mod.json",
-			"download" : "https://github.com/vcmi-mods/retreat-town/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/retreat-town/vcmi-1.8/retreat-town/mod.json",
+			"download" : "https://github.com/vcmi-mods/retreat-town/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/retreat-town/vcmi-1.7/screenshots/screen1.png",
-				"https://raw.githubusercontent.com/vcmi-mods/retreat-town/vcmi-1.7/screenshots/screen2.png",
-				"https://raw.githubusercontent.com/vcmi-mods/retreat-town/vcmi-1.7/screenshots/screen3.png"
+				"https://raw.githubusercontent.com/vcmi-mods/retreat-town/vcmi-1.8/screenshots/screen1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/retreat-town/vcmi-1.8/screenshots/screen2.png",
+				"https://raw.githubusercontent.com/vcmi-mods/retreat-town/vcmi-1.8/screenshots/screen3.png"
 			],
 			"downloadSize" : 19.002,
 			"githubStars" : 1
