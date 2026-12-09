@@ -29,12 +29,12 @@
 			"githubStars" : 1
 		},
 		"asylum-town" : {
-			"mod" : "https://github.com/vcmi-mods/asylum-town/releases/download/1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/asylum-town/releases/download/1.7/asylum-town-vcmi-1.7.zip"
+			"mod" : "https://github.com/vcmi-mods/asylum-town/releases/download/1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/asylum-town/releases/download/1.8/asylum-town-vcmi-1.8.zip"
 		},
 		"highlands-town" : {
-			"mod" : "https://github.com/vcmi-mods/highlands-town/releases/download/1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/highlands-town/releases/download/1.7/highlands-town-vcmi-1.7.zip"
+			"mod" : "https://github.com/vcmi-mods/highlands-town/releases/download/1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/highlands-town/releases/download/1.8/highlands-town-vcmi-1.8.zip"
 		},
 		"new-pavilion" : "https://github.com/vcmi-mods/new-pavilion/releases/download/1.8/mod.json",
 		"cathedral-town" : {
@@ -204,8 +204,8 @@
 		"creatures-hidden-potential" : "https://github.com/vcmi-mods/creatures-hidden-potential/releases/download/1.8/mod.json",
 		"tartarus-town" : "https://github.com/vcmi-mods/tartarus-town/releases/download/1.8/mod.json",
 		"preserve-town" : {
-			"mod" : "https://github.com/vcmi-mods/preserve-town/releases/download/1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/preserve-town/releases/download/1.7/preserve-town-vcmi-1.7.zip"
+			"mod" : "https://github.com/vcmi-mods/preserve-town/releases/download/1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/preserve-town/releases/download/1.8/preserve-town-vcmi-1.8.zip"
 		},
 		"abyss-town" : "https://github.com/vcmi-mods/abyss-town/releases/download/1.8/mod.json",
 		"retreat-town" : {
@@ -452,8 +452,8 @@
 			"download" : "https://github.com/vcmi-mods/small-era-mods/releases/download/1.7/small-era-mods-vcmi-1.7.zip"
 		},
 		"phoenix-as-a-dream" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/phoenix-as-a-dream/vcmi-1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/phoenix-as-a-dream/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/phoenix-as-a-dream/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/phoenix-as-a-dream/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 7.81,
 			"githubStars" : 3
 		},
@@ -593,12 +593,12 @@
 			"download" : "https://github.com/vcmi-mods/fused-artifacts/releases/download/1.7/fused-artifacts-vcmi-1.7.zip"
 		},
 		"immortal-cultivation-heroes" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/immortal-cultivation-heroes/vcmi-1.7/lmods/mod.json",
-			"download" : "https://github.com/vcmi-mods/immortal-cultivation-heroes/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/immortal-cultivation-heroes/vcmi-1.8/lmods/mod.json",
+			"download" : "https://github.com/vcmi-mods/immortal-cultivation-heroes/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/immortal-cultivation-heroes/vcmi-1.7/screenshots/screen1.png",
-				"https://raw.githubusercontent.com/vcmi-mods/immortal-cultivation-heroes/vcmi-1.7/screenshots/screen2.png",
-				"https://raw.githubusercontent.com/vcmi-mods/immortal-cultivation-heroes/vcmi-1.7/screenshots/screen3.png"
+				"https://raw.githubusercontent.com/vcmi-mods/immortal-cultivation-heroes/vcmi-1.8/screenshots/screen1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/immortal-cultivation-heroes/vcmi-1.8/screenshots/screen2.png",
+				"https://raw.githubusercontent.com/vcmi-mods/immortal-cultivation-heroes/vcmi-1.8/screenshots/screen3.png"
 			],
 			"downloadSize" : 21.976,
 			"githubStars" : 1
