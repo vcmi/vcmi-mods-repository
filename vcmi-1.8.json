@@ -166,7 +166,7 @@
 				"https://raw.githubusercontent.com/vcmi-mods/tarnum/vcmi-1.8/screenshots/tarnumPathfinder.png",
 				"https://raw.githubusercontent.com/vcmi-mods/tarnum/vcmi-1.8/screenshots/tarnumVizier.png"
 			],
-			"downloadSize" : 6.668,
+			"downloadSize" : 6.67,
 			"githubStars" : 0
 		},
 		"grove" : {
@@ -524,7 +524,7 @@
 				"https://raw.githubusercontent.com/vcmi-mods/factory-creatures/vcmi-1.8/screenshots/screen3.png",
 				"https://raw.githubusercontent.com/vcmi-mods/factory-creatures/vcmi-1.8/screenshots/screen4.png"
 			],
-			"downloadSize" : 39.471,
+			"downloadSize" : 39.475,
 			"githubStars" : 1
 		},
 		"luk3Z-templates-pack" : {
@@ -792,7 +792,7 @@
 		"inferno-plus" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/inferno-plus/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/inferno-plus/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 2.299,
+			"downloadSize" : 2.301,
 			"githubStars" : 0,
 			"descriptionURL" : "https://raw.githubusercontent.com/vcmi-mods/inferno-plus/vcmi-1.8/description.md",
 			"screenshots" : [
