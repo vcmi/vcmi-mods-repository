@@ -7,24 +7,24 @@
 		"courtyard" : "https://github.com/vcmi-mods/courtyard/releases/download/1.8/mod.json",
 		"neutral-heroes" : "https://github.com/vcmi-mods/neutral-heroes/releases/download/1.8/mod.json",
 		"new-old-heroes" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/new-old-heroes/mod.json",
-			"download" : "https://github.com/vcmi-mods/new-old-heroes/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/new-old-heroes/mod.json",
+			"download" : "https://github.com/vcmi-mods/new-old-heroes/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 6.31,
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneArchibald.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneBalindar.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneEscatonForge.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneEscatonForge2k.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneGauldoth.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneGolwyn.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneGwenneth.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneKastore.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneLysander.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneMirael.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneNicolas.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneRavenwood.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneSoth.png",
-				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.7/screenshots/StandaloneWaerjak.png"
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneArchibald.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneBalindar.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneEscatonForge.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneEscatonForge2k.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneGauldoth.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneGolwyn.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneGwenneth.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneKastore.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneLysander.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneMirael.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneNicolas.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneRavenwood.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneSoth.png",
+				"https://raw.githubusercontent.com/vcmi-mods/new-old-heroes/vcmi-1.8/screenshots/StandaloneWaerjak.png"
 			],
 			"githubStars" : 1
 		},
@@ -170,30 +170,30 @@
 			"githubStars" : 0
 		},
 		"grove" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.7/Grove/mod.json",
-			"download" : "https://github.com/vcmi-mods/grove/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.8/Grove/mod.json",
+			"download" : "https://github.com/vcmi-mods/grove/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.7/screenshots/screen1.png",
-				"https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.7/screenshots/screen2.png",
-				"https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.7/screenshots/screen3.png",
-				"https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.7/screenshots/screen4.png",
-				"https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.7/screenshots/screen5.png"
+				"https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.8/screenshots/screen1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.8/screenshots/screen2.png",
+				"https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.8/screenshots/screen3.png",
+				"https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.8/screenshots/screen4.png",
+				"https://raw.githubusercontent.com/vcmi-mods/grove/vcmi-1.8/screenshots/screen5.png"
 			],
 			"downloadSize" : 20.029,
 			"githubStars" : 2
 		},
 		"combine-grail" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/combine-grail/vcmi-1.7/combine-grail/mod.json",
-			"download" : "https://github.com/vcmi-mods/combine-grail/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/combine-grail/vcmi-1.8/combine-grail/mod.json",
+			"download" : "https://github.com/vcmi-mods/combine-grail/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/combine-grail/vcmi-1.7/screenshots/screen1.png"
+				"https://raw.githubusercontent.com/vcmi-mods/combine-grail/vcmi-1.8/screenshots/screen1.png"
 			],
 			"downloadSize" : 0.506,
 			"githubStars" : 1
 		},
 		"fairy-town" : {
-			"mod" : "https://github.com/vcmi-mods/fairy-town/releases/download/1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/fairy-town/releases/download/1.7/fairy-town-vcmi-1.7.zip"
+			"mod" : "https://github.com/vcmi-mods/fairy-town/releases/download/1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/fairy-town/releases/download/1.8/fairy-town-vcmi-1.8.zip"
 		},
 		"haven-town" : "https://github.com/vcmi-mods/haven-town/releases/download/1.8/mod.json",
 		"ruins-town" : "https://github.com/vcmi-mods/ruins-town/releases/download/1.8/mod.json",
@@ -220,14 +220,14 @@
 			"githubStars" : 1
 		},
 		"cetatea-town" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.7/cetatea/mod.json",
-			"download" : "https://github.com/vcmi-mods/cetatea-town/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.8/cetatea/mod.json",
+			"download" : "https://github.com/vcmi-mods/cetatea-town/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.7/screenshots/screen1.png",
-				"https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.7/screenshots/screen2.png",
-				"https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.7/screenshots/screen3.png",
-				"https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.7/screenshots/screen4.png",
-				"https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.7/screenshots/screen5.png"
+				"https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.8/screenshots/screen1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.8/screenshots/screen2.png",
+				"https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.8/screenshots/screen3.png",
+				"https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.8/screenshots/screen4.png",
+				"https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.8/screenshots/screen5.png"
 			],
 			"downloadSize" : 14.496,
 			"githubStars" : 1
@@ -263,15 +263,15 @@
 			"download" : "https://github.com/vcmi-mods/new-interface-mod/releases/download/1.7/new-interface-mod-vcmi-1.7.zip"
 		},
 		"medusa-mod" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.7/Medusa%20Mod/mod.json",
-			"download" : "https://github.com/vcmi-mods/medusa-mod/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.8/Medusa%20Mod/mod.json",
+			"download" : "https://github.com/vcmi-mods/medusa-mod/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.7/Screenshots/Screenshot_20250105_010237.png",
-				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.7/Screenshots/Screenshot_20250105_010319.png",
-				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.7/Screenshots/Screenshot_20250105_010533.png",
-				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.7/Screenshots/Screenshot_20250107_000703.png",
-				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.7/Screenshots/Screenshot_20250107_000734.png",
-				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.7/Screenshots/Screenshot_20250107_001024.png"
+				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.8/Screenshots/Screenshot_20250105_010237.png",
+				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.8/Screenshots/Screenshot_20250105_010319.png",
+				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.8/Screenshots/Screenshot_20250105_010533.png",
+				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.8/Screenshots/Screenshot_20250107_000703.png",
+				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.8/Screenshots/Screenshot_20250107_000734.png",
+				"https://raw.githubusercontent.com/vcmi-mods/medusa-mod/refs/heads/vcmi-1.8/Screenshots/Screenshot_20250107_001024.png"
 			],
 			"downloadSize" : 20.027,
 			"githubStars" : 1
@@ -286,13 +286,13 @@
 			"githubStars" : 0
 		},
 		"greenhouse-town" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/greenhouse-town/vcmi-1.7/Greenhouse/mod.json",
-			"download" : "https://github.com/vcmi-mods/greenhouse-town/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/greenhouse-town/vcmi-1.8/Greenhouse/mod.json",
+			"download" : "https://github.com/vcmi-mods/greenhouse-town/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/greenhouse-town/vcmi-1.7/screenshots/screen1.png",
-				"https://raw.githubusercontent.com/vcmi-mods/greenhouse-town/vcmi-1.7/screenshots/screen2.png",
-				"https://raw.githubusercontent.com/vcmi-mods/greenhouse-town/vcmi-1.7/screenshots/screen3.png",
-				"https://raw.githubusercontent.com/vcmi-mods/greenhouse-town/vcmi-1.7/screenshots/screen4.png"
+				"https://raw.githubusercontent.com/vcmi-mods/greenhouse-town/vcmi-1.8/screenshots/screen1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/greenhouse-town/vcmi-1.8/screenshots/screen2.png",
+				"https://raw.githubusercontent.com/vcmi-mods/greenhouse-town/vcmi-1.8/screenshots/screen3.png",
+				"https://raw.githubusercontent.com/vcmi-mods/greenhouse-town/vcmi-1.8/screenshots/screen4.png"
 			],
 			"downloadSize" : 14.247,
 			"githubStars" : 2
@@ -410,24 +410,24 @@
 			"githubStars" : 2
 		},
 		"vampires-only-gameplay-enhancements" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/vampires-only-gameplay-enhancements/vcmi-1.7/vampiresOnlyGameplayEnhancements/mod.json",
-			"download" : "https://github.com/vcmi-mods/vampires-only-gameplay-enhancements/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/vampires-only-gameplay-enhancements/vcmi-1.8/vampiresOnlyGameplayEnhancements/mod.json",
+			"download" : "https://github.com/vcmi-mods/vampires-only-gameplay-enhancements/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 3.204,
 			"githubStars" : 0,
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/vampires-only-gameplay-enhancements/vcmi-1.7/screenshots/ScreenshotSource.png"
+				"https://raw.githubusercontent.com/vcmi-mods/vampires-only-gameplay-enhancements/vcmi-1.8/screenshots/ScreenshotSource.png"
 			]
 		},
 		"farriery-town" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.7/farriery-town/mod.json",
-			"download" : "https://github.com/vcmi-mods/farriery-town/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.8/farriery-town/mod.json",
+			"download" : "https://github.com/vcmi-mods/farriery-town/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.7/screenshots/buildings.png",
-				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.7/screenshots/Dragon%20Utopia.png",
-				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.7/screenshots/Farriery-town-and-lineup.png",
-				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.7/screenshots/lineup.png",
-				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.7/screenshots/screen06.png",
-				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.7/screenshots/Spoiled%20Land.png"
+				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.8/screenshots/buildings.png",
+				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.8/screenshots/Dragon%20Utopia.png",
+				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.8/screenshots/Farriery-town-and-lineup.png",
+				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.8/screenshots/lineup.png",
+				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.8/screenshots/screen06.png",
+				"https://raw.githubusercontent.com/vcmi-mods/farriery-town/vcmi-1.8/screenshots/Spoiled%20Land.png"
 			],
 			"downloadSize" : 34.284,
 			"githubStars" : 2
@@ -464,16 +464,16 @@
 			"githubStars" : 3
 		},
 		"object-pack" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.7/object-pack/mod.json",
-			"download" : "https://github.com/vcmi-mods/object-pack/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.8/object-pack/mod.json",
+			"download" : "https://github.com/vcmi-mods/object-pack/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.7/screenshots/screen01.png",
-				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.7/screenshots/screen02.png",
-				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.7/screenshots/screen03.png",
-				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.7/screenshots/screen04.png",
-				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.7/screenshots/screen05.png",
-				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.7/screenshots/screen06.png",
-				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.7/screenshots/screen07.png"
+				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.8/screenshots/screen01.png",
+				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.8/screenshots/screen02.png",
+				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.8/screenshots/screen03.png",
+				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.8/screenshots/screen04.png",
+				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.8/screenshots/screen05.png",
+				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.8/screenshots/screen06.png",
+				"https://raw.githubusercontent.com/vcmi-mods/object-pack/vcmi-1.8/screenshots/screen07.png"
 			],
 			"downloadSize" : 6.407,
 			"githubStars" : 1
@@ -491,26 +491,26 @@
 			"githubStars" : 1
 		},
 		"graphics-balance-music" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/graphics-balance-music/vcmi-1.7/graphics-balance-music/mod.json",
-			"download" : "https://github.com/vcmi-mods/graphics-balance-music/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/graphics-balance-music/vcmi-1.8/graphics-balance-music/mod.json",
+			"download" : "https://github.com/vcmi-mods/graphics-balance-music/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 119.311,
 			"githubStars" : 2
 		},
 		"new-summon-spells" : "https://github.com/vcmi-mods/new-summon-spells/releases/download/1.8/mod.json",
 		"witchking-artifacts" : {
-			"mod" : "https://github.com/vcmi-mods/witchking-artifacts/releases/download/1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/witchking-artifacts/releases/download/1.7/witchking-artifacts-vcmi-1.7.zip"
+			"mod" : "https://github.com/vcmi-mods/witchking-artifacts/releases/download/1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/witchking-artifacts/releases/download/1.8/witchking-artifacts-vcmi-1.8.zip"
 		},
 		"moon-artifacts" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.7/moon-artifacts/mod.json",
-			"download" : "https://github.com/vcmi-mods/moon-artifacts/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.8/moon-artifacts/mod.json",
+			"download" : "https://github.com/vcmi-mods/moon-artifacts/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.7/screenshots/screen1.png",
-				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.7/screenshots/screen2.png",
-				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.7/screenshots/screen3.png",
-				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.7/screenshots/screen4.png",
-				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.7/screenshots/screen5.png",
-				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.7/screenshots/screen6.png"
+				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.8/screenshots/screen1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.8/screenshots/screen2.png",
+				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.8/screenshots/screen3.png",
+				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.8/screenshots/screen4.png",
+				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.8/screenshots/screen5.png",
+				"https://raw.githubusercontent.com/vcmi-mods/moon-artifacts/vcmi-1.8/screenshots/screen6.png"
 			],
 			"downloadSize" : 2.392,
 			"githubStars" : 1
@@ -571,8 +571,8 @@
 			"githubStars" : 3
 		},
 		"overall-ai-bonus" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/overall-ai-bonus/vcmi-1.7/overall-ai-bonus/mod.json",
-			"download" : "https://github.com/vcmi-mods/overall-ai-bonus/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/overall-ai-bonus/vcmi-1.8/overall-ai-bonus/mod.json",
+			"download" : "https://github.com/vcmi-mods/overall-ai-bonus/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 0.063,
 			"githubStars" : 2
 		},
@@ -589,8 +589,8 @@
 			"githubStars" : 3
 		},
 		"fused-artifacts" : {
-			"mod" : "https://github.com/vcmi-mods/fused-artifacts/releases/download/1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/fused-artifacts/releases/download/1.7/fused-artifacts-vcmi-1.7.zip"
+			"mod" : "https://github.com/vcmi-mods/fused-artifacts/releases/download/1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/fused-artifacts/releases/download/1.8/fused-artifacts-vcmi-1.8.zip"
 		},
 		"immortal-cultivation-heroes" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/immortal-cultivation-heroes/vcmi-1.8/lmods/mod.json",
@@ -622,8 +622,8 @@
 			"githubStars" : 3
 		},
 		"alternate-townscreens" : {
-			"mod" : "https://github.com/vcmi-mods/alternate-townscreens/releases/download/1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/alternate-townscreens/releases/download/1.7/alternate-townscreens-vcmi-1.7.zip"
+			"mod" : "https://github.com/vcmi-mods/alternate-townscreens/releases/download/1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/alternate-townscreens/releases/download/1.8/alternate-townscreens-vcmi-1.8.zip"
 		},
 		"a-song-of-ice-and-fire" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/a-song-of-ice-and-fire/main/a-song-of-ice-and-fire/mod.json",
@@ -643,18 +643,18 @@
 			"githubStars" : 3
 		},
 		"ark-town" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/ark-town/vcmi-1.7/ark-town/mod.json",
-			"download" : "https://github.com/vcmi-mods/ark-town/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/ark-town/vcmi-1.8/ark-town/mod.json",
+			"download" : "https://github.com/vcmi-mods/ark-town/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/ark-town/vcmi-1.7/screenshots/screen1.png",
-				"https://raw.githubusercontent.com/vcmi-mods/ark-town/vcmi-1.7/screenshots/screen2.png"
+				"https://raw.githubusercontent.com/vcmi-mods/ark-town/vcmi-1.8/screenshots/screen1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/ark-town/vcmi-1.8/screenshots/screen2.png"
 			],
 			"downloadSize" : 16.715,
 			"githubStars" : 1
 		},
 		"kremlin-town" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/kremlin-town/vcmi-1.7/kremlin-town/mod.json",
-			"download" : "https://github.com/vcmi-mods/kremlin-town/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/kremlin-town/vcmi-1.8/kremlin-town/mod.json",
+			"download" : "https://github.com/vcmi-mods/kremlin-town/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/kremlin-town/vcmi-1.6/screenshots/screen1.png",
 				"https://raw.githubusercontent.com/vcmi-mods/kremlin-town/vcmi-1.6/screenshots/screen2.png",
@@ -743,12 +743,12 @@
 		"tears-of-ashan" : "https://github.com/vcmi-mods/tears-of-ashan/releases/download/1.8/mod.json",
 		"the-great-expansion" : "https://github.com/vcmi-mods/the-great-expansion/releases/download/1.8/mod.json",
 		"forest-fort" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/forest-fort/vcmi-1.7/forest-fort/mod.json",
-			"download" : "https://github.com/vcmi-mods/forest-fort/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/forest-fort/vcmi-1.8/forest-fort/mod.json",
+			"download" : "https://github.com/vcmi-mods/forest-fort/archive/refs/heads/vcmi-1.8.zip",
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/forest-fort/vcmi-1.7/screenshots/screen01.png",
-				"https://raw.githubusercontent.com/vcmi-mods/forest-fort/vcmi-1.7/screenshots/screen02.png",
-				"https://raw.githubusercontent.com/vcmi-mods/forest-fort/vcmi-1.7/screenshots/screen03.png"
+				"https://raw.githubusercontent.com/vcmi-mods/forest-fort/vcmi-1.8/screenshots/screen01.png",
+				"https://raw.githubusercontent.com/vcmi-mods/forest-fort/vcmi-1.8/screenshots/screen02.png",
+				"https://raw.githubusercontent.com/vcmi-mods/forest-fort/vcmi-1.8/screenshots/screen03.png"
 			],
 			"downloadSize" : 14.755,
 			"githubStars" : 1
@@ -759,27 +759,27 @@
 			"download" : "https://github.com/vcmi-mods/h3landscape/releases/download/1.7/h3landscape-vcmi-1.7.zip"
 		},
 		"cradle-town" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/cradle-town/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/cradle-town/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 30.685,
 			"githubStars" : 3,
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.7/screenshots/screen1.png",
-				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.7/screenshots/screen2.png",
-				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.7/screenshots/screen3.png",
-				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.7/screenshots/screen4.png",
-				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.7/screenshots/screen5.png",
-				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.7/screenshots/screen6.png"
+				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/screenshots/screen1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/screenshots/screen2.png",
+				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/screenshots/screen3.png",
+				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/screenshots/screen4.png",
+				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/screenshots/screen5.png",
+				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/screenshots/screen6.png"
 			]
 		},
 		"nevermore-town" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/nevermore-town/vcmi-1.7/mod.json",
-			"download" : "https://github.com/vcmi-mods/nevermore-town/archive/refs/heads/vcmi-1.7.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/nevermore-town/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/nevermore-town/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 26.728,
 			"githubStars" : 1,
 			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/nevermore-town/vcmi-1.7/screenshots/screen1.png",
-				"https://raw.githubusercontent.com/vcmi-mods/nevermore-town/vcmi-1.7/screenshots/screen2.png"
+				"https://raw.githubusercontent.com/vcmi-mods/nevermore-town/vcmi-1.8/screenshots/screen1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/nevermore-town/vcmi-1.8/screenshots/screen2.png"
 			]
 		},
 		"an-expansion" : {
