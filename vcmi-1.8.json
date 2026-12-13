@@ -880,6 +880,12 @@
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-takamagahara/vcmi-1.8/screenshots/01-takamagahara-loading.png"
 			]
+		},
+		"heroes-memorial" : {
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/heroes-memorial/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/heroes-memorial/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 949.827,
+			"githubStars" : 0
 		}
 	}
 }
