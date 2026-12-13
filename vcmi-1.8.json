@@ -830,7 +830,7 @@
 		"aom-norse" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-norse/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 193.629,
+			"downloadSize" : 193.644,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/screenshots/01-norse-loading.png"
@@ -839,7 +839,7 @@
 		"aom-aztec" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-aztec/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 145.883,
+			"downloadSize" : 145.898,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/screenshots/01-aztec-loading.png"
@@ -848,7 +848,7 @@
 		"aom-greek" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-greek/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 204.63,
+			"downloadSize" : 204.632,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/screenshots/01-greek-loading.png"
@@ -857,7 +857,7 @@
 		"aom-egyptian" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-egyptian/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 168.589,
+			"downloadSize" : 168.605,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/01-egypt-loading.png"
@@ -866,12 +866,21 @@
 		"aom-shenzhou" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-shenzhou/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 582.037,
+			"downloadSize" : 581.567,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/01-shenzhou-loading.png"
 			]
 		},
+		"aom-takamagahara" : {
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-takamagahara/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/aom-takamagahara/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 249.793,
+			"githubStars" : 0,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/vcmi-mods/aom-takamagahara/vcmi-1.8/screenshots/01-takamagahara-loading.png"
+			]
+		,
 		"heroes-memorial" : {
 			"mod" : "https://raw.githubusercontent.com/yche2990/heroes-memorial/vcmi-1.8/mod.json",
 			"download" : "https://github.com/yche2990/heroes-memorial/archive/refs/heads/vcmi-1.8.zip",
