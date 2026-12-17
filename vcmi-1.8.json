@@ -913,7 +913,9 @@
 		},
 		"hit-landing-effects" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/hit-landing-effects/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/hit-landing-effects/archive/refs/heads/vcmi-1.8.zip"
+			"download" : "https://github.com/vcmi-mods/hit-landing-effects/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 0.475,
+			"githubStars" : 0
 		}
 	}
 }
