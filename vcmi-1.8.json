@@ -886,6 +886,10 @@
 			"download" : "https://github.com/vcmi-mods/heroes-memorial/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 955.869,
 			"githubStars" : 0
-		}
+		},
+		"VCMI-Lost-Factory" : {
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/VCMI-Lost-Factory/archive/refs/heads/vcmi-1.8.zip"
+		}		
 	}
 }
