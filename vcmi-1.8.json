@@ -910,6 +910,10 @@
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Sapper-Glider-RU.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Sapper-Glider-Studio.png"
 			]
+		},
+		"hit-landing-effects" : {
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/hit-landing-effects/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/hit-landing-effects/archive/refs/heads/vcmi-1.8.zip"
 		}
 	}
 }
