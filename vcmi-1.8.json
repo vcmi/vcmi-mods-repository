@@ -919,7 +919,9 @@
 		},
 		"maps-by-taxmex" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/maps-by-taxmex/archive/refs/heads/vcmi-1.8.zip"
+			"download" : "https://github.com/vcmi-mods/maps-by-taxmex/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 4.078,
+			"githubStars" : 0
 		}
 	}
 }
