@@ -890,7 +890,7 @@
 		"VCMI-Lost-Factory" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/VCMI-Lost-Factory/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 394.282,
+			"downloadSize" : 409.487,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Combined-Battle.png",
@@ -900,15 +900,19 @@
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Devourer-EN.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Devourer-RU.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Devourer-Studio.png",
+				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Ferrokinetic-EN.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Glider-EN.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Glider-RU.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Glider-Studio.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Lost-Factory-Copperjaw-Reveal.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Lost-Factory-Devourer-Reveal.png",
+				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Lost-Factory-Ferrokinetic-Reveal.png",
+				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Lost-Factory-Technomage-Reveal.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Sapper-Glider-Chokepoint.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Sapper-Glider-EN.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Sapper-Glider-RU.png",
-				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Sapper-Glider-Studio.png"
+				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Sapper-Glider-Studio.png",
+				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Technomage-EN.png"
 			]
 		},
 		"hit-landing-effects" : {
