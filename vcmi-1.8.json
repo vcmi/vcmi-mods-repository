@@ -928,21 +928,21 @@
 			"githubStars" : 0
 		},
 		"h75-xel" : {
-			"mod" : "https://raw.githubusercontent.com/yche2990/h75-xel/vcmi-1.8/mod.json",
-			"download" : "https://github.com/yche2990/h75-xel/archive/refs/heads/vcmi-1.8.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/h75-xel/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/h75-xel/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 136.465,
 			"githubStars" : 0,
 			"screenshots" : [
-				"https://raw.githubusercontent.com/yche2990/h75-xel/vcmi-1.8/screenshots/01-xel-loading.png"
+				"https://raw.githubusercontent.com/vcmi-mods/h75-xel/vcmi-1.8/screenshots/01-xel-loading.png"
 			]
 		},
 		"h75-citadel" : {
-			"mod" : "https://raw.githubusercontent.com/yche2990/h75-citadel/vcmi-1.8/mod.json",
-			"download" : "https://github.com/yche2990/h75-citadel/archive/refs/heads/vcmi-1.8.zip",
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/h75-citadel/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/h75-citadel/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 107.05,
 			"githubStars" : 0,
 			"screenshots" : [
-				"https://raw.githubusercontent.com/yche2990/h75-citadel/vcmi-1.8/screenshots/01-citadel-loading.png"
+				"https://raw.githubusercontent.com/vcmi-mods/h75-citadel/vcmi-1.8/screenshots/01-citadel-loading.png"
 			]
 		}
 	}
