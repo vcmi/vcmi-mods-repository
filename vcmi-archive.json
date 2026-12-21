@@ -31,7 +31,7 @@
 	"small-era-mods" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/small-era-mods/vcmi-1.8/small-era-mods/mod.json",
 		"download" : "https://github.com/misiokles/small-era-mods/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 15.076,
+		"downloadSize" : 15.18,
 		"githubStars" : 0
 	},
 	"HoMM3-alternative-towns-music" : {
@@ -61,7 +61,7 @@
 	"peachville-town" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/peachville-town/vcmi-1.8/peachville-town/mod.json",
 		"download" : "https://github.com/misiokles/peachville-town/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 8.069,
+		"downloadSize" : 8.07,
 		"githubStars" : 0
 	},
 	"palace-town" : {
@@ -73,7 +73,7 @@
 	"h4-arts-hero" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/h4-arts-hero/vcmi-1.8/h4-arts-hero/mod.json",
 		"download" : "https://github.com/misiokles/h4-arts-hero/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 0.226,
+		"downloadSize" : 0.228,
 		"githubStars" : 0
 	},
 	"h2-artifacts" : {
@@ -97,25 +97,25 @@
 	"swarm-town" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/swarm-town/vcmi-1.8/swarm-town/mod.json",
 		"download" : "https://github.com/misiokles/swarm-town/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 219.817,
+		"downloadSize" : 219.804,
 		"githubStars" : 0
 	},
 	"rampstorm" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/rampstorm/vcmi-1.8/rampstorm/mod.json",
 		"download" : "https://github.com/misiokles/rampstorm/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 8.255,
+		"downloadSize" : 8.258,
 		"githubStars" : 0
 	},
 	"atlantis-town" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/atlantis-town/vcmi-1.8/atlantis-town/mod.json",
 		"download" : "https://github.com/misiokles/atlantis-town/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 11.283,
+		"downloadSize" : 11.282,
 		"githubStars" : 0
 	},
 	"technocracy-town" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/technocracy-town/vcmi-1.8/technocracy-town/mod.json",
 		"download" : "https://github.com/misiokles/technocracy-town/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 17.798,
+		"downloadSize" : 17.8,
 		"githubStars" : 0,
 		"screenshots" : [
 			"https://raw.githubusercontent.com/misiokles/technocracy-town/vcmi-1.8/screenshots/screen01.png",
@@ -138,7 +138,7 @@
 			"https://raw.githubusercontent.com/misiokles/haven-old/vcmi-1.8/screenshots/screen3.png",
 			"https://raw.githubusercontent.com/misiokles/haven-old/vcmi-1.8/screenshots/screen4.png"
 		],
-		"downloadSize" : 13.341,
+		"downloadSize" : 13.342,
 		"githubStars" : 0
 	},
 	"bastille-old" : {
@@ -150,7 +150,7 @@
 			"https://raw.githubusercontent.com/misiokles/bastille-old/vcmi-1.8/screenshots/screen3.png",
 			"https://raw.githubusercontent.com/misiokles/bastille-old/vcmi-1.8/screenshots/screen4.png"
 		],
-		"downloadSize" : 17.591,
+		"downloadSize" : 17.589,
 		"githubStars" : 0
 	},
 	"fiorin-heroes" : {
@@ -173,7 +173,7 @@
 			"https://raw.githubusercontent.com/misiokles/plane-of-earth-town/vcmi-1.8/screenshots/screen3.png",
 			"https://raw.githubusercontent.com/misiokles/plane-of-earth-town/vcmi-1.8/screenshots/screen4.png"
 		],
-		"downloadSize" : 14.417,
+		"downloadSize" : 14.418,
 		"githubStars" : 0
 	},
 	"might-town" : {
@@ -185,7 +185,7 @@
 			"https://raw.githubusercontent.com/misiokles/might-town/vcmi-1.8/screenshots/screen3.png",
 			"https://raw.githubusercontent.com/misiokles/might-town/vcmi-1.8/screenshots/screen4.png"
 		],
-		"downloadSize" : 16.616,
+		"downloadSize" : 16.618,
 		"githubStars" : 0
 	},
 	"covenant-town" : {
@@ -197,7 +197,7 @@
 			"https://raw.githubusercontent.com/misiokles/covenant-town/vcmi-1.8/screenshots/screen3.png",
 			"https://raw.githubusercontent.com/misiokles/covenant-town/vcmi-1.8/screenshots/screen4.png"
 		],
-		"downloadSize" : 37.548,
+		"downloadSize" : 37.547,
 		"githubStars" : 0
 	},
 	"ruins092-town" : {
@@ -210,7 +210,7 @@
 			"https://raw.githubusercontent.com/misiokles/ruins-092/vcmi-1.8/screenshots/screen4.png",
 			"https://raw.githubusercontent.com/misiokles/ruins-092/vcmi-1.8/screenshots/screen5.png"
 		],
-		"downloadSize" : 14.789,
+		"downloadSize" : 14.791,
 		"githubStars" : 0
 	},
 	"glacier-town" : {
@@ -220,7 +220,7 @@
 			"https://raw.githubusercontent.com/misiokles/glacier-town/vcmi-1.8/screenshots/screen1.png",
 			"https://raw.githubusercontent.com/misiokles/glacier-town/vcmi-1.8/screenshots/screen2.png"
 		],
-		"downloadSize" : 13.565,
+		"downloadSize" : 13.566,
 		"githubStars" : 0
 	},
 	"limes-town" : {
@@ -232,7 +232,7 @@
 			"https://raw.githubusercontent.com/misiokles/limes-town/vcmi-1.8/screenshots/screen3.png",
 			"https://raw.githubusercontent.com/misiokles/limes-town/vcmi-1.8/screenshots/screen4.png"
 		],
-		"downloadSize" : 22.388,
+		"downloadSize" : 22.39,
 		"githubStars" : 0
 	},
 	"christmas-town" : {
@@ -244,7 +244,7 @@
 			"https://raw.githubusercontent.com/misiokles/christmas-town/vcmi-1.8/screenshots/screen3.png",
 			"https://raw.githubusercontent.com/misiokles/christmas-town/vcmi-1.8/screenshots/screen4.png"
 		],
-		"downloadSize" : 16.153,
+		"downloadSize" : 16.152,
 		"githubStars" : 0
 	},
 	"warlock-town" : {
@@ -255,13 +255,13 @@
 			"https://raw.githubusercontent.com/misiokles/warlock-town/vcmi-1.8/screenshots/screen2.png",
 			"https://raw.githubusercontent.com/misiokles/warlock-town/vcmi-1.8/screenshots/screen3.png"
 		],
-		"downloadSize" : 14.243,
+		"downloadSize" : 14.245,
 		"githubStars" : 0
 	},
 	"mythology-town" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/mythology-town/vcmi-1.8/mythology-town/mod.json",
 		"download" : "https://github.com/misiokles/mythology-town/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 10.815,
+		"downloadSize" : 10.817,
 		"githubStars" : 0
 	},
 	"abode-town" : {
@@ -278,7 +278,7 @@
 	"pah3-singleplayer-tournament" : {
 		"mod" : "https://raw.githubusercontent.com/vcmi-mods/pah3-singleplayer-tournament/vcmi-1.8/pah3-singleplayer-tournament/mod.json",
 		"download" : "https://github.com/vcmi-mods/pah3-singleplayer-tournament/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 2.313,
+		"downloadSize" : 2.315,
 		"githubStars" : 1,
 		"screenshots" : [
 			"https://raw.githubusercontent.com/vcmi-mods/pah3-singleplayer-tournament/vcmi-1.8/screenshots/screen1.png",
@@ -301,7 +301,7 @@
 			"https://raw.githubusercontent.com/misiokles/crossroads-of-worlds/vcmi-1.8/screenshots/screen09.png",
 			"https://raw.githubusercontent.com/misiokles/crossroads-of-worlds/vcmi-1.8/screenshots/screen10.png"
 		],
-		"downloadSize" : 151.446,
+		"downloadSize" : 151.434,
 		"githubStars" : 0
 	},
 	"blazers-town" : {
@@ -312,7 +312,7 @@
 			"https://raw.githubusercontent.com/misiokles/blazers-town/vcmi-1.8/screenshots/screen02.png",
 			"https://raw.githubusercontent.com/misiokles/blazers-town/vcmi-1.8/screenshots/screen03.png"
 		],
-		"downloadSize" : 18.689,
+		"downloadSize" : 18.692,
 		"githubStars" : 0
 	},
 	"wild-valley-town" : {
@@ -324,7 +324,7 @@
 			"https://raw.githubusercontent.com/misiokles/wild-valley-town/vcmi-1.8/screenshots/screen03.png",
 			"https://raw.githubusercontent.com/misiokles/wild-valley-town/vcmi-1.8/screenshots/screen04.png"
 		],
-		"downloadSize" : 16.636,
+		"downloadSize" : 16.641,
 		"githubStars" : 0
 	},
 	"evergreen-town" : {
@@ -336,7 +336,7 @@
 			"https://raw.githubusercontent.com/misiokles/evergreen-town/vcmi-1.8/screenshots/screen03.png",
 			"https://raw.githubusercontent.com/misiokles/evergreen-town/vcmi-1.8/screenshots/screen04.png"
 		],
-		"downloadSize" : 15.32,
+		"downloadSize" : 15.325,
 		"githubStars" : 0
 	},
 	"h2-towns" : {
@@ -349,7 +349,7 @@
 			"https://raw.githubusercontent.com/misiokles/h2-towns/vcmi-1.8/screenshots/screen4.png",
 			"https://raw.githubusercontent.com/misiokles/h2-towns/vcmi-1.8/screenshots/screen5.png"
 		],
-		"downloadSize" : 63.742,
+		"downloadSize" : 63.77,
 		"githubStars" : 0
 	},
 	"haven-vovan" : {
@@ -358,25 +358,25 @@
 		"screenshots" : [
 			"https://raw.githubusercontent.com/misiokles/haven-vovan/vcmi-1.8/screenshots/screen1.png"
 		],
-		"downloadSize" : 12.872,
+		"downloadSize" : 12.877,
 		"githubStars" : 0
 	},
 	"old-court-town" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/old-court-town/vcmi-1.8/old-court-town/mod.json",
 		"download" : "https://github.com/misiokles/old-court-town/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 12.721,
+		"downloadSize" : 12.728,
 		"githubStars" : 0
 	},
 	"naga-town" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/naga-town/vcmi-1.8/naga-town/mod.json",
 		"download" : "https://github.com/misiokles/naga-town/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 33.462,
+		"downloadSize" : 33.463,
 		"githubStars" : 1
 	},
 	"land-of-light" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/land-of-light/vcmi-1.8/land-of-light/mod.json",
 		"download" : "https://github.com/misiokles/land-of-light/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 51.853,
+		"downloadSize" : 51.854,
 		"githubStars" : 0,
 		"screenshots" : [
 			"https://raw.githubusercontent.com/misiokles/land-of-light/vcmi-1.8/screenshots/01.png",
@@ -402,7 +402,7 @@
 	"reworked-commanders" : {
 		"mod" : "https://raw.githubusercontent.com/vcmi-mods/reworked-commanders/vcmi-1.8/mod.json",
 		"download" : "https://github.com/vcmi-mods/reworked-commanders/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 9.266,
+		"downloadSize" : 9.272,
 		"githubStars" : 0,
 		"screenshots" : [
 			"https://raw.githubusercontent.com/vcmi-mods/reworked-commanders/vcmi-1.8/screenshots/screen1.png",
