@@ -129,30 +129,6 @@
 		"downloadSize" : 19.259,
 		"githubStars" : 0
 	},
-	"haven-old" : {
-		"mod" : "https://raw.githubusercontent.com/misiokles/haven-old/vcmi-1.8/haven-old/mod.json",
-		"download" : "https://github.com/misiokles/haven-old/archive/refs/heads/vcmi-1.8.zip",
-		"screenshots" : [
-			"https://raw.githubusercontent.com/misiokles/haven-old/vcmi-1.8/screenshots/screen1.png",
-			"https://raw.githubusercontent.com/misiokles/haven-old/vcmi-1.8/screenshots/screen2.png",
-			"https://raw.githubusercontent.com/misiokles/haven-old/vcmi-1.8/screenshots/screen3.png",
-			"https://raw.githubusercontent.com/misiokles/haven-old/vcmi-1.8/screenshots/screen4.png"
-		],
-		"downloadSize" : 13.342,
-		"githubStars" : 0
-	},
-	"bastille-old" : {
-		"mod" : "https://raw.githubusercontent.com/misiokles/bastille-old/vcmi-1.8/bastille-old/mod.json",
-		"download" : "https://github.com/misiokles/bastille-old/archive/refs/heads/vcmi-1.8.zip",
-		"screenshots" : [
-			"https://raw.githubusercontent.com/misiokles/bastille-old/vcmi-1.8/screenshots/screen1.png",
-			"https://raw.githubusercontent.com/misiokles/bastille-old/vcmi-1.8/screenshots/screen2.png",
-			"https://raw.githubusercontent.com/misiokles/bastille-old/vcmi-1.8/screenshots/screen3.png",
-			"https://raw.githubusercontent.com/misiokles/bastille-old/vcmi-1.8/screenshots/screen4.png"
-		],
-		"downloadSize" : 17.589,
-		"githubStars" : 0
-	},
 	"fiorin-heroes" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/fiorin-heroes/vcmi-1.8/fiorin-heroes/mod.json",
 		"download" : "https://github.com/misiokles/fiorin-heroes/archive/refs/heads/vcmi-1.8.zip",
@@ -198,19 +174,6 @@
 			"https://raw.githubusercontent.com/misiokles/covenant-town/vcmi-1.8/screenshots/screen4.png"
 		],
 		"downloadSize" : 37.547,
-		"githubStars" : 0
-	},
-	"ruins092-town" : {
-		"mod" : "https://raw.githubusercontent.com/misiokles/ruins-092/vcmi-1.8/ruins-092/mod.json",
-		"download" : "https://github.com/misiokles/ruins-092/archive/refs/heads/vcmi-1.8.zip",
-		"screenshots" : [
-			"https://raw.githubusercontent.com/misiokles/ruins-092/vcmi-1.8/screenshots/screen1.png",
-			"https://raw.githubusercontent.com/misiokles/ruins-092/vcmi-1.8/screenshots/screen2.png",
-			"https://raw.githubusercontent.com/misiokles/ruins-092/vcmi-1.8/screenshots/screen3.png",
-			"https://raw.githubusercontent.com/misiokles/ruins-092/vcmi-1.8/screenshots/screen4.png",
-			"https://raw.githubusercontent.com/misiokles/ruins-092/vcmi-1.8/screenshots/screen5.png"
-		],
-		"downloadSize" : 14.791,
 		"githubStars" : 0
 	},
 	"glacier-town" : {
@@ -350,15 +313,6 @@
 			"https://raw.githubusercontent.com/misiokles/h2-towns/vcmi-1.8/screenshots/screen5.png"
 		],
 		"downloadSize" : 63.77,
-		"githubStars" : 0
-	},
-	"haven-vovan" : {
-		"mod" : "https://raw.githubusercontent.com/misiokles/haven-vovan/vcmi-1.8/haven-vovan/mod.json",
-		"download" : "https://github.com/misiokles/haven-vovan/archive/refs/heads/vcmi-1.8.zip",
-		"screenshots" : [
-			"https://raw.githubusercontent.com/misiokles/haven-vovan/vcmi-1.8/screenshots/screen1.png"
-		],
-		"downloadSize" : 12.877,
 		"githubStars" : 0
 	},
 	"old-court-town" : {
