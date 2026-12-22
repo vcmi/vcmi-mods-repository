@@ -476,12 +476,6 @@
 			"downloadSize" : 0.01,
 			"githubStars" : 1
 		},
-		"graphics-balance-music" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/graphics-balance-music/vcmi-1.8/graphics-balance-music/mod.json",
-			"download" : "https://github.com/vcmi-mods/graphics-balance-music/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 119.311,
-			"githubStars" : 2
-		},
 		"new-summon-spells" : "https://github.com/vcmi-mods/new-summon-spells/releases/download/1.8/mod.json",
 		"witchking-artifacts" : {
 			"mod" : "https://github.com/vcmi-mods/witchking-artifacts/releases/download/1.8/mod.json",
