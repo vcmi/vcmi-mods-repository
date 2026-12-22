@@ -402,7 +402,7 @@
 	"reworked-commanders" : {
 		"mod" : "https://raw.githubusercontent.com/vcmi-mods/reworked-commanders/vcmi-1.8/mod.json",
 		"download" : "https://github.com/vcmi-mods/reworked-commanders/archive/refs/heads/vcmi-1.8.zip",
-		"downloadSize" : 9.272,
+		"downloadSize" : 9.284,
 		"githubStars" : 0,
 		"screenshots" : [
 			"https://raw.githubusercontent.com/vcmi-mods/reworked-commanders/vcmi-1.8/screenshots/screen1.png",
