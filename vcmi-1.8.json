@@ -938,6 +938,11 @@
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/h75-citadel/vcmi-1.8/screenshots/01-citadel-loading.png"
 			]
+		},
+		"helmet-oath" : {
+			"mod" : "https://raw.githubusercontent.com/krstivoja/helmet-oath/main/helmet-oath/mod.json",
+			"download" : "https://github.com/krstivoja/helmet-oath/archive/refs/heads/main.zip",
+			"downloadSize" : 0.724
 		}
 	}
 }
