@@ -942,7 +942,12 @@
 		"helmet-oath" : {
 			"mod" : "https://raw.githubusercontent.com/krstivoja/helmet-oath/main/helmet-oath/mod.json",
 			"download" : "https://github.com/krstivoja/helmet-oath/archive/refs/heads/main.zip",
-			"downloadSize" : 0.724
+			"downloadSize" : 1.866,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/krstivoja/helmet-oath/main/screenshots/01-hero-with-redemption.png",
+				"https://raw.githubusercontent.com/krstivoja/helmet-oath/main/screenshots/02-archangel-in-battle.png",
+				"https://raw.githubusercontent.com/krstivoja/helmet-oath/main/screenshots/03-an-angel-joins.png"
+			]
 		}
 	}
 }
