@@ -941,7 +941,9 @@
 		},
 		"community-patches" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/community-patches/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/community-patches/archive/refs/heads/vcmi-1.8.zip"
+			"download" : "https://github.com/vcmi-mods/community-patches/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 122.441,
+			"githubStars" : 0
 		}
 	}
 }
