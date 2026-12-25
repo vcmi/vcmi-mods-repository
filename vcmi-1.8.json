@@ -883,8 +883,8 @@
 		},
 		"VCMI-Lost-Factory" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/VCMI-Lost-Factory/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 409.487,
+			"download" : "https://github.com/RusMermaid/VCMI-Lost-Factory/releases/download/v1.0.0/LostFactory-VCMI-Catalog-v1.0.0-hotfix.zip",
+			"downloadSize" : 10.994,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Combined-Battle.png",
