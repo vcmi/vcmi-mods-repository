@@ -946,6 +946,18 @@
 			"download" : "https://github.com/vcmi-mods/community-patches/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 122.801,
 			"githubStars" : 0
+		},
+		"atlantyda-town" : {
+			"mod" : "https://raw.githubusercontent.com/Smismas/atlantis-town/vcmi-1.8/atlantyda-town/mod.json",
+			"descriptionURL" : "https://raw.githubusercontent.com/Smismas/atlantis-town/vcmi-1.8/atlantyda-town/description.md",
+			"download" : "https://github.com/Smismas/atlantis-town/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 34.464,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/Smismas/atlantis-town/vcmi-1.8/screenshots/01-town.png",
+				"https://raw.githubusercontent.com/Smismas/atlantis-town/vcmi-1.8/screenshots/02-creatures.png",
+				"https://raw.githubusercontent.com/Smismas/atlantis-town/vcmi-1.8/screenshots/03-siege.png",
+				"https://raw.githubusercontent.com/Smismas/atlantis-town/vcmi-1.8/screenshots/04-heroes.png"
+			]
 		}
 	}
 }
