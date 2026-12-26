@@ -203,7 +203,7 @@
 				"https://raw.githubusercontent.com/vcmi-mods/retreat-town/vcmi-1.8/screenshots/screen3.png"
 			],
 			"downloadSize" : 20.125,
-			"githubStars" : 1
+			"githubStars" : 2
 		},
 		"cetatea-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/cetatea-town/vcmi-1.8/cetatea/mod.json",
@@ -742,7 +742,7 @@
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/cradle-town/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 30.685,
-			"githubStars" : 3,
+			"githubStars" : 4,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/screenshots/screen1.png",
 				"https://raw.githubusercontent.com/vcmi-mods/cradle-town/vcmi-1.8/screenshots/screen2.png",
@@ -799,7 +799,7 @@
 		"aom-atlantean" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-atlantean/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 152.707,
+			"downloadSize" : 153.713,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-atlantean/vcmi-1.8/screenshots/01-atlantis-loading.png"
@@ -809,7 +809,7 @@
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/summit-town/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 20.062,
-			"githubStars" : 2,
+			"githubStars" : 3,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/screenshots/screenshot1.png",
 				"https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/screenshots/screenshot2.png"
@@ -824,7 +824,7 @@
 		"aom-norse" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-norse/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 193.514,
+			"downloadSize" : 194.529,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-norse/vcmi-1.8/screenshots/01-norse-loading.png"
@@ -833,7 +833,7 @@
 		"aom-aztec" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-aztec/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 145.788,
+			"downloadSize" : 146.886,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-aztec/vcmi-1.8/screenshots/01-aztec-loading.png"
@@ -842,7 +842,7 @@
 		"aom-greek" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-greek/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 204.521,
+			"downloadSize" : 206.025,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-greek/vcmi-1.8/screenshots/01-greek-loading.png"
@@ -851,7 +851,7 @@
 		"aom-egyptian" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-egyptian/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 168.493,
+			"downloadSize" : 169.679,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-egyptian/vcmi-1.8/screenshots/01-egypt-loading.png"
@@ -860,7 +860,7 @@
 		"aom-shenzhou" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-shenzhou/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 581.449,
+			"downloadSize" : 583.104,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-shenzhou/vcmi-1.8/screenshots/01-shenzhou-loading.png"
@@ -869,7 +869,7 @@
 		"aom-takamagahara" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/aom-takamagahara/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/aom-takamagahara/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 249.678,
+			"downloadSize" : 250.838,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/aom-takamagahara/vcmi-1.8/screenshots/01-takamagahara-loading.png"
@@ -878,13 +878,13 @@
 		"heroes-memorial" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/heroes-memorial/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/heroes-memorial/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 955.775,
+			"downloadSize" : 1032.974,
 			"githubStars" : 0
 		},
 		"VCMI-Lost-Factory" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/VCMI-Lost-Factory/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 409.487,
+			"downloadSize" : 469.476,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Combined-Battle.png",
@@ -901,6 +901,8 @@
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Lost-Factory-Copperjaw-Reveal.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Lost-Factory-Devourer-Reveal.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Lost-Factory-Ferrokinetic-Reveal.png",
+				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Lost-Factory-Tavern-R7-EN.png",
+				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Lost-Factory-Tavern-R7-RU.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Lost-Factory-Technomage-Reveal.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Sapper-Glider-Chokepoint.png",
 				"https://raw.githubusercontent.com/vcmi-mods/VCMI-Lost-Factory/vcmi-1.8/screenshots/Sapper-Glider-EN.png",
@@ -924,7 +926,7 @@
 		"h75-xel" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/h75-xel/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/h75-xel/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 136.71,
+			"downloadSize" : 143.386,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/h75-xel/vcmi-1.8/screenshots/01-xel-loading.png"
@@ -933,7 +935,7 @@
 		"h75-citadel" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/h75-citadel/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/h75-citadel/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 107.344,
+			"downloadSize" : 114.848,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/h75-citadel/vcmi-1.8/screenshots/01-citadel-loading.png"
