@@ -950,6 +950,23 @@
 			"download" : "https://github.com/vcmi-mods/grod-town/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 63.732,
 			"githubStars" : 0
+		},
+		"hive-armada" : {
+			"mod" : "https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/hive-armada/mod.json",
+			"download" : "https://github.com/ArkadiDoktor/hive-armada-town/archive/refs/heads/main.zip",
+			"downloadSize" : 173.448,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/screenshots/01-town.png",
+				"https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/screenshots/02-big-battle.png",
+				"https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/screenshots/03-adventure-map.png",
+				"https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/screenshots/04-siege.png",
+				"https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/screenshots/05-hive-empress-in-battle.png",
+				"https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/screenshots/06-void-blade-rockets.png",
+				"https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/screenshots/07-hive-corner.png",
+				"https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/screenshots/08-town-hall.png",
+				"https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/screenshots/09-hero-kragg.png",
+				"https://raw.githubusercontent.com/ArkadiDoktor/hive-armada-town/main/screenshots/10-dune-don.png"
+			]
 		}
 	}
 }
