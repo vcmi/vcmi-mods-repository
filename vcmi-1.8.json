@@ -953,7 +953,21 @@
 		},
 		"hive-armada-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/hive-armada-town/archive/refs/heads/vcmi-1.8.zip"
+			"download" : "https://github.com/vcmi-mods/hive-armada-town/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 173.293,
+			"githubStars" : 0,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/01-town.png",
+				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/02-big-battle.png",
+				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/03-adventure-map.png",
+				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/04-siege.png",
+				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/05-hive-empress-in-battle.png",
+				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/06-void-blade-rockets.png",
+				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/07-hive-corner.png",
+				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/08-town-hall.png",
+				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/09-hero-kragg.png",
+				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/10-dune-don.png"
+			]
 		}
 	}
 }
