@@ -587,7 +587,7 @@
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/heroes3-extended-soundtrack/main/mod.json",
 			"download" : "https://github.com/vcmi-mods/heroes3-extended-soundtrack/archive/refs/heads/main.zip",
 			"downloadSize" : 249.239,
-			"githubStars" : 7
+			"githubStars" : 8
 		},
 		"hq-music" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/hq-music/main/mod.json",
@@ -755,7 +755,7 @@
 		"nevermore-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/nevermore-town/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/nevermore-town/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 26.728,
+			"downloadSize" : 35.477,
 			"githubStars" : 1,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/nevermore-town/vcmi-1.8/screenshots/screen1.png",
@@ -808,7 +808,7 @@
 		"summit-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/summit-town/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 20.062,
+			"downloadSize" : 22.178,
 			"githubStars" : 3,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/screenshots/screenshot1.png",
@@ -920,7 +920,7 @@
 		"maps-by-taxmex" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/maps-by-taxmex/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 4.078,
+			"downloadSize" : 4.079,
 			"githubStars" : 0
 		},
 		"h75-xel" : {
