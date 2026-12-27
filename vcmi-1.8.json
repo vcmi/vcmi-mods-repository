@@ -935,11 +935,21 @@
 		},
 		"atlantis-town-new" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/atlantis-town-new/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/atlantis-town-new/archive/refs/heads/vcmi-1.8.zip"
+			"download" : "https://github.com/vcmi-mods/atlantis-town-new/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 36.465,
+			"githubStars" : 0,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/vcmi-mods/atlantis-town-new/vcmi-1.8/screenshots/01-town.png",
+				"https://raw.githubusercontent.com/vcmi-mods/atlantis-town-new/vcmi-1.8/screenshots/02-creatures.png",
+				"https://raw.githubusercontent.com/vcmi-mods/atlantis-town-new/vcmi-1.8/screenshots/03-siege.png",
+				"https://raw.githubusercontent.com/vcmi-mods/atlantis-town-new/vcmi-1.8/screenshots/04-heroes.png"
+			]
 		},
 		"grod-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/grod-town/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/grod-town/archive/refs/heads/vcmi-1.8.zip"
+			"download" : "https://github.com/vcmi-mods/grod-town/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 63.732,
+			"githubStars" : 0
 		}
 	}
 }
