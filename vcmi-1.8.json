@@ -353,20 +353,6 @@
 			"download" : "https://github.com/vcmi-mods/zefix/releases/download/1.7/zefix-vcmi-1.7.zip"
 		},
 		"adventure-spells-pack" : "https://github.com/vcmi-mods/adventure-spells-pack/releases/download/1.8/mod.json",
-		"third-upgrades" : {
-			"mod" : "https://raw.githubusercontent.com/vcmi-mods/third-upgrades/vcmi-1.7/third-upgrades/mod.json",
-			"download" : "https://github.com/vcmi-mods/third-upgrades/archive/refs/heads/vcmi-1.7.zip",
-			"screenshots" : [
-				"https://raw.githubusercontent.com/vcmi-mods/third-upgrades/vcmi-1.7/screenshots/screen01.png",
-				"https://raw.githubusercontent.com/vcmi-mods/third-upgrades/vcmi-1.7/screenshots/screen02.png",
-				"https://raw.githubusercontent.com/vcmi-mods/third-upgrades/vcmi-1.7/screenshots/screen03.png",
-				"https://raw.githubusercontent.com/vcmi-mods/third-upgrades/vcmi-1.7/screenshots/screen04.png",
-				"https://raw.githubusercontent.com/vcmi-mods/third-upgrades/vcmi-1.7/screenshots/screen05.png",
-				"https://raw.githubusercontent.com/vcmi-mods/third-upgrades/vcmi-1.7/screenshots/screen06.png"
-			],
-			"downloadSize" : 74.657,
-			"githubStars" : 11
-		},
 		"mighty-heroes-iii" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/mighty-heroes-iii/vcmi-1.7/mighty-heroes-iii/mod.json",
 			"download" : "https://github.com/vcmi-mods/mighty-heroes-iii/archive/refs/heads/vcmi-1.7.zip",
@@ -946,6 +932,14 @@
 			"download" : "https://github.com/vcmi-mods/community-patches/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 122.801,
 			"githubStars" : 0
+		},
+		"atlantis-town-new" : {
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/atlantis-town-new/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/atlantis-town-new/archive/refs/heads/vcmi-1.8.zip"
+		},
+		"grod-town" : {
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/grod-town/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/grod-town/archive/refs/heads/vcmi-1.8.zip"
 		}
 	}
 }
