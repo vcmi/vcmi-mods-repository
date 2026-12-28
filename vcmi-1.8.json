@@ -968,6 +968,7 @@
 				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/09-hero-kragg.png",
 				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/10-dune-don.png"
 			]
-		}
+		},
+		"warcraft-tribute" : "https://github.com/vcmi-mods/warcraft-tribute/releases/download/1.8/mod.json"
 	}
 }
