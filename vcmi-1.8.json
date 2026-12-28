@@ -1,5 +1,6 @@
 {
 	"availableMods" : {
+		"warcraft-tribute" : "https://github.com/vcmi-mods/warcraft-tribute/releases/download/1.8/mod.json",
 		"vcmi-extras" : "https://github.com/vcmi-mods/vcmi-extras/releases/download/1.8/mod.json",
 		"hota" : "https://github.com/vcmi-mods/horn-of-the-abyss/releases/download/1.8/mod.json",
 		"wake-of-gods" : "https://github.com/vcmi-mods/wake-of-gods/releases/download/1.8/mod.json",
