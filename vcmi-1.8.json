@@ -1041,7 +1041,7 @@
 		"warcraft-tribute" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/warcraft-tribute/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/warcraft-tribute/archive/refs/heads/vcmi-1.8.zip"
-		}		
+		},	
 		"fred79-objects" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/fred79-objects/archive/refs/heads/vcmi-1.8.zip"
