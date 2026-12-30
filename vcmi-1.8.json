@@ -910,7 +910,7 @@
 		"heroes-memorial" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/heroes-memorial/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/heroes-memorial/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 1295.616,
+			"downloadSize" : 1295.618,
 			"githubStars" : 0,
 			"descriptionURL" : "https://raw.githubusercontent.com/vcmi-mods/heroes-memorial/vcmi-1.8/description.md",
 			"screenshots" : [
@@ -984,7 +984,7 @@
 		"h75-citadel" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/h75-citadel/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/h75-citadel/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 70.598,
+			"downloadSize" : 70.599,
 			"githubStars" : 0,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/h75-citadel/vcmi-1.8/screenshots/01-town.png",
@@ -1040,15 +1040,60 @@
 		},
 		"warcraft-tribute" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/warcraft-tribute/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/warcraft-tribute/archive/refs/heads/vcmi-1.8.zip"
-		},	
+			"download" : "https://github.com/vcmi-mods/warcraft-tribute/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 3.144,
+			"githubStars" : 1,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/vcmi-mods/warcraft-tribute/vcmi-1.8/screenshots/4b909dd7d097f2509938b1e456065d56.png",
+				"https://raw.githubusercontent.com/vcmi-mods/warcraft-tribute/vcmi-1.8/screenshots/c9a6f09d07ee6d26ba0d63b59e15792a.png"
+			]
+		},
 		"fred79-objects" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/fred79-objects/archive/refs/heads/vcmi-1.8.zip"
+			"download" : "https://github.com/vcmi-mods/fred79-objects/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 50.995,
+			"githubStars" : 0,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/screenshots/screen1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/screenshots/screen2.png",
+				"https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/screenshots/screen3.png",
+				"https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/screenshots/screen4.png",
+				"https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/screenshots/screen5.png",
+				"https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/screenshots/screen6.png",
+				"https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/screenshots/screen7.png",
+				"https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/screenshots/screen8.png",
+				"https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/screenshots/screen9.png"
+			]
 		},
 		"maps-converted-from-era" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/maps-converted-from-era/archive/refs/heads/vcmi-1.8.zip"
+			"download" : "https://github.com/vcmi-mods/maps-converted-from-era/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 69.401,
+			"githubStars" : 0,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen00.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen01.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen02.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen03.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen04.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen05.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen06.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen07.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen08.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen09.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen10.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen11.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen12.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen13.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen14.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen15.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen16.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen17.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen18.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen19.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen20.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen21.png"
+			]
 		}
 	}
 }
