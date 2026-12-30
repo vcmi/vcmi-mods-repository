@@ -1038,6 +1038,17 @@
 				"https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/screenshots/10-dune-don.png"
 			]
 		},
-		"warcraft-tribute" : "https://github.com/vcmi-mods/warcraft-tribute/releases/download/1.8/mod.json"
+		"warcraft-tribute" : {
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/warcraft-tribute/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/warcraft-tribute/archive/refs/heads/vcmi-1.8.zip"
+		}		
+		"fred79-objects" : {
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/fred79-objects/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/fred79-objects/archive/refs/heads/vcmi-1.8.zip"
+		},
+		"maps-converted-from-era" : {
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/maps-converted-from-era/archive/refs/heads/vcmi-1.8.zip"
+		}
 	}
 }
