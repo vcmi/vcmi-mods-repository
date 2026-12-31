@@ -910,7 +910,7 @@
 		"heroes-memorial" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/heroes-memorial/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/heroes-memorial/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 1295.618,
+			"downloadSize" : 1295.621,
 			"githubStars" : 0,
 			"descriptionURL" : "https://raw.githubusercontent.com/vcmi-mods/heroes-memorial/vcmi-1.8/description.md",
 			"screenshots" : [
@@ -1017,8 +1017,8 @@
 		"grod-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/grod-town/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/grod-town/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 63.732,
-			"githubStars" : 0
+			"downloadSize" : 68.037,
+			"githubStars" : 1
 		},
 		"hive-armada-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/mod.json",
