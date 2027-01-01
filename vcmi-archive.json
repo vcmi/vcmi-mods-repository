@@ -127,7 +127,7 @@
 		"mod" : "https://raw.githubusercontent.com/kdmcser/eldorado-town/vcmi-1.5/mod.json",
 		"download" : "https://github.com/kdmcser/eldorado-town/archive/refs/heads/vcmi-1.5.zip",
 		"downloadSize" : 19.259,
-		"githubStars" : 0
+		"githubStars" : 1
 	},
 	"fiorin-heroes" : {
 		"mod" : "https://raw.githubusercontent.com/misiokles/fiorin-heroes/vcmi-1.8/fiorin-heroes/mod.json",
