@@ -800,7 +800,7 @@
 		"summit-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/summit-town/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 27.735,
+			"downloadSize" : 28.55,
 			"githubStars" : 3,
 			"screenshots" : [
 				"https://raw.githubusercontent.com/vcmi-mods/summit-town/vcmi-1.8/screenshots/screenshot1.png",
@@ -963,8 +963,20 @@
 		"maps-by-taxmex" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/maps-by-taxmex/archive/refs/heads/vcmi-1.8.zip",
-			"downloadSize" : 4.079,
-			"githubStars" : 0
+			"downloadSize" : 21.193,
+			"githubStars" : 0,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/screenshots/Screenshot1.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/screenshots/Screenshot10.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/screenshots/Screenshot11.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/screenshots/Screenshot12.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/screenshots/Screenshot13.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/screenshots/Screenshot2.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/screenshots/Screenshot5.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/screenshots/Screenshot8.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/screenshots/Screenshot9.png",
+				"https://raw.githubusercontent.com/vcmi-mods/maps-by-taxmex/vcmi-1.8/screenshots/Screenshot_4.png"
+			]
 		},
 		"h75-xel" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/h75-xel/vcmi-1.8/mod.json",
@@ -1018,7 +1030,7 @@
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/grod-town/vcmi-1.8/mod.json",
 			"download" : "https://github.com/vcmi-mods/grod-town/archive/refs/heads/vcmi-1.8.zip",
 			"downloadSize" : 68.037,
-			"githubStars" : 1
+			"githubStars" : 2
 		},
 		"hive-armada-town" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/hive-armada-town/vcmi-1.8/mod.json",
@@ -1097,7 +1109,18 @@
 		},
 		"glory-of-war" : {
 			"mod" : "https://raw.githubusercontent.com/vcmi-mods/glory-of-war/vcmi-1.8/mod.json",
-			"download" : "https://github.com/vcmi-mods/glory-of-war/archive/refs/heads/vcmi-1.8.zip"
+			"download" : "https://github.com/vcmi-mods/glory-of-war/archive/refs/heads/vcmi-1.8.zip",
+			"downloadSize" : 39.961,
+			"githubStars" : 0,
+			"screenshots" : [
+				"https://raw.githubusercontent.com/vcmi-mods/glory-of-war/vcmi-1.8/screenshots/screen01.png",
+				"https://raw.githubusercontent.com/vcmi-mods/glory-of-war/vcmi-1.8/screenshots/screen02.png",
+				"https://raw.githubusercontent.com/vcmi-mods/glory-of-war/vcmi-1.8/screenshots/screen03.png",
+				"https://raw.githubusercontent.com/vcmi-mods/glory-of-war/vcmi-1.8/screenshots/screen04.png",
+				"https://raw.githubusercontent.com/vcmi-mods/glory-of-war/vcmi-1.8/screenshots/screen05.png",
+				"https://raw.githubusercontent.com/vcmi-mods/glory-of-war/vcmi-1.8/screenshots/screen06.png",
+				"https://raw.githubusercontent.com/vcmi-mods/glory-of-war/vcmi-1.8/screenshots/screen07.png"
+			]
 		}
 	}
 }
