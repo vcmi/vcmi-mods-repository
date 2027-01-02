@@ -1094,6 +1094,10 @@
 				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen20.png",
 				"https://raw.githubusercontent.com/vcmi-mods/maps-converted-from-era/vcmi-1.8/screenshots/screen21.png"
 			]
+		},
+		"glory-of-war" : {
+			"mod" : "https://raw.githubusercontent.com/vcmi-mods/glory-of-war/vcmi-1.8/mod.json",
+			"download" : "https://github.com/vcmi-mods/glory-of-war/archive/refs/heads/vcmi-1.8.zip"
 		}
 	}
 }
